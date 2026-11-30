@@ -16,7 +16,7 @@ export const TIER_COLORS = {
   GUEST: "#6B7280", // 🌫️ GUEST: Dymovo-sivá
   HOSŤ: "#6B7280", // 🌫️ GUEST: Dymovo-sivá
   HOST: "#6B7280", // 🌫️ GUEST: Dymovo-sivá
-  FREEMIUM: "#00f3ff", // ❄️ FREEMIUM: Kybernetický cyan
+  FREEMIUM: "#6B7280", // Dymová sivá (Anonymný Hosť)
   PRO: "#00FF00", // 🟢 PRO: Ostrá neónová zelená
   PROMIUM: "#00FF00", // 🟢 PROMIUM: Neónová zelená
   OMEGA: "#FFD700", // ☄️ OMEGA: Legendárna zlatá
